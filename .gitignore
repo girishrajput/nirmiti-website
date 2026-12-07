@@ -1,0 +1,5 @@
+# Local staging archives & OS/FTP metadata
+staging/
+.DS_Store
+**/.DS_Store
+.ftpquota

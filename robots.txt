@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /extra/
+Disallow: /staging/
+Disallow: /cgi-bin/
+
+Sitemap: https://www.nirmitiinfosystems.com/sitemap.xml
