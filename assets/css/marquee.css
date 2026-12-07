@@ -1,0 +1,40 @@
+.simple-marquee-container * {
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.simple-marquee-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  min-height: 120px;
+  position: relative;
+}
+.simple-marquee-container .marquee,
+.simple-marquee-container *[class^="marquee"] {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.simple-marquee-container .marquee-content-items {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+  margin: 0;
+  list-style: none;
+}
+.simple-marquee-container .marquee-content-items li {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 90px;
+  padding: 10px 16px;
+}
+.simple-marquee-container .marquee-content-items li img {
+  max-height: 64px;
+  max-width: 130px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
